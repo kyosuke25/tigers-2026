@@ -1,0 +1,8 @@
+node_modules/
+dist/
+output/
+.playwright-cli/
+.wrangler/
+Tigers-2026-Vite.zip
+*.log
+AGENTS.local.md

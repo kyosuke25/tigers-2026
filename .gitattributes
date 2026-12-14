@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.woff2 binary
+*.jpg binary
+# Vite がライセンス文をそのまま HTML に埋め込むため、原文の改行を維持する。
+src/notices.txt -text

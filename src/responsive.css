@@ -1,0 +1,488 @@
+@media (min-width: 1650px) and (max-height: 825px) {
+  :root {
+    --hero: clamp(540px, 36vw, 710px);
+  }
+}
+@media (min-width: 901px) and (max-width: 1110px) {
+  :root {
+    --edge: 4%;
+  }
+  .story {
+    font-size: min(1.07vw, calc(var(--hero) * 0.024));
+  }
+  .arena {
+    width: 66%;
+    right: 0.25%;
+  }
+  .chapter p {
+    font-size: 1.2em;
+  }
+  .chapter .source,
+  .back {
+    font-size: 1.12em;
+  }
+  .match {
+    font-size: 1.17em;
+  }
+  .play {
+    font-size: 1.23em;
+  }
+  .camera-actions {
+    gap: 7px;
+    right: 3.6%;
+  }
+  .camera-actions > button {
+    width: 38px;
+    height: 38px;
+  }
+}
+@media (max-width: 900px), (max-aspect-ratio: 4/5) and (max-width: 1100px) {
+  :root {
+    --top: 70px;
+    --edge: 5%;
+    --timeline: 165px;
+  }
+  .top-inner {
+    padding: 0 var(--edge);
+  }
+  .brand {
+    gap: 7px;
+  }
+  .brand span {
+    font-size: 20px;
+  }
+  .tiger {
+    width: 43px;
+  }
+  .header-actions {
+    gap: 12px;
+  }
+  .sound b {
+    font-size: 13px;
+  }
+  .sound {
+    gap: 7px;
+  }
+  nav {
+    gap: clamp(18px, 3.3vw, 38px);
+  }
+  nav a {
+    font-size: 13px;
+  }
+  .hero {
+    height: auto;
+  }
+  .hero-inner {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    min-height: calc(100svh - var(--top) - var(--timeline));
+    padding: clamp(18px, 4vw, 32px) 0 20px;
+    align-items: center;
+    max-width: 750px;
+    --action-height: 48px;
+    --camera-size: 42px;
+  }
+  .story {
+    display: contents;
+  }
+  #story-copy {
+    grid-row: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: clamp(186px, 43vw, 240px);
+    z-index: 1;
+    padding: 0 var(--edge);
+  }
+  .overview {
+    width: min(100%, 540px);
+    container-type: inline-size;
+    font-size: 14px;
+  }
+  .overview h1 {
+    display: grid;
+    grid-template-columns: 59fr 41fr;
+    align-items: center;
+    position: relative;
+    column-gap: 1.6cqw;
+  }
+  .jp-title {
+    grid-column: 1/-1;
+    font-size: clamp(13px, 3.8cqw, 18px);
+    margin-bottom: 2.4cqw;
+    justify-self: center;
+  }
+  .year {
+    font-size: 27.6cqw;
+    margin: 0;
+    letter-spacing: 0;
+    line-height: 1.11;
+  }
+  .review {
+    font-size: 13.26cqw;
+    white-space: normal;
+    line-height: 1.013;
+    margin: 0;
+    transform-origin: 50% 50%;
+  }
+  .champions,
+  .record {
+    display: inline-flex;
+    vertical-align: middle;
+    margin-top: 3.4cqw;
+  }
+  .champions {
+    font-size: 4.45cqw;
+    gap: 0.36em;
+    letter-spacing: 0.01em;
+  }
+  .record {
+    float: right;
+    gap: 2.5cqw;
+    font-size: 3.12cqw;
+  }
+  .record b {
+    font-size: 1.97em;
+  }
+  .record > span {
+    gap: 0.25em;
+  }
+  .record > span + span::before {
+    margin-right: 1.48cqw;
+  }
+  .record .win-rate {
+    display: none;
+  }
+  .arena {
+    grid-row: 2;
+    align-self: center;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: clamp(255px, 78vw, 505px);
+    z-index: 1;
+  }
+  .arena::before {
+    bottom: 1%;
+  }
+  #stadium {
+    height: calc(100% - 18px);
+  }
+  body:not(.expanded) .arena.close-view {
+    mask-image: none;
+  }
+  body:not(.expanded) .arena.close-view #stadium {
+    mask-image: linear-gradient(180deg, transparent, #000 12%, #000 85%, transparent);
+  }
+  body:not(.expanded) .arena.close-view {
+    background: none;
+  }
+  .hero:has(.close-view) .ink {
+    opacity: 0.03;
+  }
+  .view-tip {
+    font-size: 11px;
+    bottom: 2px;
+  }
+  .story-actions {
+    grid-row: 3;
+    position: relative;
+    z-index: 1;
+    align-self: center;
+    justify-self: start;
+    margin: 10px 0 0 var(--edge);
+    gap: 10px;
+  }
+  .play {
+    font-size: 14px;
+    min-height: var(--action-height);
+    padding: 0 2.35em 0 1.45em;
+    gap: 0.65em;
+    letter-spacing: 0.02em;
+  }
+  .back {
+    font-size: 12px;
+  }
+  .back span {
+    display: none;
+  }
+  .story-actions:has(.back:not([hidden])) .play {
+    padding-right: 1.22em;
+    padding-left: 1.22em;
+  }
+  .story-actions:has(.back:not([hidden])) .play i {
+    display: none;
+  }
+  .camera-actions {
+    right: var(--edge);
+    gap: 9px;
+  }
+  body:not(.expanded) .arena .camera-actions {
+    bottom: calc(-10px - (var(--action-height) + var(--camera-size)) / 2);
+    right: var(--edge);
+  }
+  .camera-actions > button {
+    width: var(--camera-size);
+    height: var(--camera-size);
+  }
+  body:not(.expanded) .hero-inner {
+    grid-template-rows: auto auto auto;
+    align-content: center;
+  }
+  .ink,
+  .hero:has(.chapter) .ink {
+    height: min(108vw, 690px);
+    top: auto;
+    bottom: 0;
+    mask-image: linear-gradient(to bottom, transparent 8%, #000 36%, #000 66%, transparent 91%);
+  }
+  #nodes {
+    min-width: 925px;
+  }
+  .timeline-inner {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .timeline-top {
+    padding: 0 var(--edge);
+  }
+  .timeline h2 {
+    font-size: 22px;
+  }
+  .timeline-inner {
+    gap: 12px;
+  }
+  .node {
+    font-size: 13px;
+  }
+  .chapter {
+    margin: auto;
+    width: 100%;
+    max-width: 580px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    column-gap: 4vw;
+    row-gap: 9px;
+    font-size: clamp(13px, 2.1vw, 16px);
+    position: relative;
+    padding-bottom: 8px;
+  }
+  .chapter-kicker {
+    grid-row: 1;
+    grid-column: 1/-1;
+    font-size: 1.23em;
+  }
+  .chapter .date {
+    font-size: clamp(36px, 10.2vw, 67px);
+    margin: 0;
+    grid-row: 2;
+    letter-spacing: 0;
+    line-height: 1;
+  }
+  .chapter h1 {
+    font-size: clamp(17px, 5.15vw, 32px);
+    grid-row: 2;
+    letter-spacing: 0;
+  }
+  .chapter .match {
+    grid-row: 3;
+    grid-column: 1/-1;
+    margin: 0;
+    font-size: 1em;
+    gap: 0.7em;
+  }
+  .match b {
+    font-size: 1.6em;
+  }
+  .match .venue {
+    font-size: 0.88em;
+    padding-left: 0.7em;
+  }
+  .chapter p {
+    grid-row: 4;
+    grid-column: 1/-1;
+    margin: 0;
+    font-size: 1em;
+    line-height: 1.75;
+    letter-spacing: 0.01em;
+  }
+  .chapter .source {
+    position: absolute;
+    top: 2px;
+    right: 0;
+    font-size: 0.83em;
+  }
+}
+@media (max-width: 710px) {
+  :root {
+    --top: 94px;
+    --timeline: 162px;
+  }
+  .top-inner {
+    grid-template-columns: 1fr auto;
+    grid-template-rows: 54px 39px;
+  }
+  .brand span {
+    font-size: 20px;
+  }
+  .tiger {
+    width: 40px;
+  }
+  nav {
+    grid-row: 2;
+    grid-column: 1/-1;
+    justify-content: space-around;
+    gap: 0;
+  }
+  nav a {
+    font-size: 13px;
+    letter-spacing: 0.025em;
+  }
+  .sound b {
+    font-size: 12px;
+  }
+  .header-actions {
+    gap: 10px;
+  }
+  #info {
+    width: 24px;
+  }
+  #info svg,
+  .sound svg {
+    width: 19px;
+    height: 19px;
+  }
+  .camera-actions {
+    gap: 8px;
+  }
+  .camera-actions svg {
+    width: 19px;
+    height: 19px;
+  }
+  .hero-inner {
+    --action-height: 44px;
+    --camera-size: 40px;
+    max-height: none;
+    padding-bottom: 18px;
+  }
+  .timeline h2 {
+    font-size: 21px;
+  }
+  .step-controls {
+    gap: 8px;
+  }
+  #count {
+    margin-right: 5px;
+    gap: 0.45em;
+    font-size: 16px;
+  }
+  .timeline-inner {
+    gap: 13px;
+  }
+  .step-controls button {
+    height: 34px;
+    width: 34px;
+  }
+  #nodes {
+    min-width: 855px;
+  }
+  .node {
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+  .node b {
+    font-size: 20px;
+  }
+  .expanded .view-tip {
+    left: 5%;
+    transform: none;
+    bottom: 27px;
+  }
+  #guide {
+    padding: 24px;
+    font-size: 13px;
+  }
+  #guide h2 {
+    font-size: 18px;
+  }
+  #close-guide {
+    top: 22px;
+    right: 16px;
+    width: 31px;
+    height: 31px;
+  }
+}
+@media (max-width: 410px) {
+  .play {
+    font-size: 13px;
+    padding-right: 1.9em;
+    padding-left: 1.3em;
+    gap: 0.53em;
+  }
+  .play i {
+    right: 0.73em;
+    width: 0.73em;
+  }
+  .story-actions {
+    gap: 9px;
+  }
+  .camera-actions {
+    gap: 6px;
+  }
+  .hero-inner {
+    --camera-size: 37px;
+  }
+  .back {
+    font-size: 11px;
+  }
+}
+@media (max-width: 365px) {
+  .header-actions .divider,
+  .sound b {
+    display: none;
+  }
+  .brand {
+    gap: 5px;
+  }
+  .chapter h1 {
+    font-size: 16px;
+  }
+  .chapter {
+    font-size: 12px;
+  }
+  .timeline h2 {
+    font-size: 16px;
+  }
+  #count {
+    font-size: 15px;
+    gap: 0.36em;
+  }
+  .story-actions {
+    gap: 5px;
+  }
+  .play {
+    font-size: 12px;
+  }
+  .story-actions:has(.back:not([hidden])) .play {
+    padding: 0 1.04em;
+  }
+  .back {
+    line-height: 1.28;
+  }
+  .camera-actions {
+    gap: 5px;
+  }
+  .hero-inner {
+    --camera-size: 35px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
